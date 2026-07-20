@@ -1,0 +1,19 @@
+# Python / Django
+backend/venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/**/migrations/__pycache__/
+backend/.env
+backend/media/
+backend/staticfiles/
+backend/db.sqlite3
+*.pyc
+
+# Node / React
+frontend/node_modules/
+frontend/.env
+frontend/build/
+
+# OS/editor junk
+.DS_Store
+*.swp
